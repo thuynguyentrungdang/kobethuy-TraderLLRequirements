@@ -1,0 +1,161 @@
+{
+    "modEnabled": true,
+    "modDebug": true,
+    
+    "traders": {
+        "Prapor": [ 
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": 100,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ],
+        "Therapist": [
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ],
+        "Skier": [
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ],
+        "Peacekeeper": [
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ],
+        "Mechanic": [
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ],
+        "Ragman": [
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ],
+        "Jaeger": [
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            },
+            {
+                "minLevel": -1,
+                "minSalesSum": -1,
+                "minStanding": -1
+            }
+        ]
+    }
+}
